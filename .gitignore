@@ -1,0 +1,12 @@
+# Python
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Too big for GitHub, and rebuilt by the notebooks
+data/
+checkpoints/
+chatty.jsonl
+
+# Local tool settings
+.claude/

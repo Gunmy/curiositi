@@ -1,0 +1,8 @@
+numpy
+datasets        # download TinyStories and FineWeb-Edu
+tokenizers      # train your 16K cat-free vocabulary
+safetensors     # save the finished model
+tqdm            # progress bars
+requests        # talk to Ollama
+wordfreq        # check that made-up words aren't real
+matplotlib
