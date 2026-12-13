@@ -4,9 +4,14 @@ __pycache__/
 .ipynb_checkpoints/
 
 # Too big for GitHub, and rebuilt by the notebooks
-data/
+data/*
 checkpoints/
 chatty.jsonl
+
+# ...except the two small folders with first messages for the chat generator (b), so a new machine needs no setup
+!data/dailydialog_clean/
+!data/smoltalk_clean/
+data/*/cache-*.arrow
 
 # Local tool settings
 .claude/

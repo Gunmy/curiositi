@@ -1,0 +1,51 @@
+{
+  "builder_name": "parquet",
+  "citation": "",
+  "config_name": "everyday-conversations",
+  "dataset_name": "smoltalk",
+  "dataset_size": 2027074,
+  "description": "",
+  "download_size": 999052,
+  "features": {
+    "full_topic": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "messages": {
+      "feature": {
+        "content": {
+          "dtype": "string",
+          "_type": "Value"
+        },
+        "role": {
+          "dtype": "string",
+          "_type": "Value"
+        }
+      },
+      "_type": "List"
+    }
+  },
+  "homepage": "",
+  "license": "",
+  "size_in_bytes": 3026126,
+  "splits": {
+    "train": {
+      "name": "train",
+      "num_bytes": 1926605,
+      "num_examples": 2260,
+      "dataset_name": "smoltalk"
+    },
+    "test": {
+      "name": "test",
+      "num_bytes": 100469,
+      "num_examples": 119,
+      "dataset_name": "smoltalk"
+    }
+  },
+  "version": {
+    "version_str": "0.0.0",
+    "major": 0,
+    "minor": 0,
+    "patch": 0
+  }
+}
